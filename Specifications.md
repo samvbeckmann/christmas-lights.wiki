@@ -20,7 +20,7 @@ Version 1.0.2
 ##### B. Usage
 1. I/O for the matrix keypad will be connected to GPIO ports on the TIVA board.
 (Req III.1, Spec I.A.4)
-2. The PWM pins on the TIVA board will connect to the data / clock pins on the LED strip.
+2. Two GPIO pins on the TIVA board will connect to the data / clock pins on the LED strip.
 (Req I.1, I.2, Spec I.A.1)
 3. The 5V power supply shall connect to the +5V pin on the LED strip.
 (Req II.2, Spec I.A.1, I.A.2)
