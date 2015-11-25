@@ -1,6 +1,6 @@
 #Specifications
 
-Version 1.0.1
+Version 1.0.2
 
 ### I. Hardware
 #### A. Components
@@ -39,7 +39,7 @@ Version 1.0.1
 (Req III.1)
 6. The driver library will be a rewritten version of [Adafruit's Library](https://github.com/adafruit/LPD8806)
 (Spec II.A.5)
-7. Commands will be passed to the LED strip via the TIVA's PWN.
+7. Commands will be passed to the LED strip via an SPI protocol, specific to the LED strip.
 (Req I.1, I.2, II.1, Spec I.A.1, I.B.2, II.A.6)
 
 #### B. Patterns
