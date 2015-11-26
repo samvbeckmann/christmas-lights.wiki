@@ -1,6 +1,6 @@
 #Specifications
 
-Version 1.0.2
+Version 1.0.3
 
 ### I. Hardware
 #### A. Components
@@ -51,7 +51,7 @@ All Patterns repeat indefinitely, until a new pattern is provided.
 3. Ping-Pong: One pixel bounces back and forth across the strip.
 4. Rainbow: The whole strip cycles through all the colors available. 
 5. Rainbow Cycle: Cycles through all the colors available, varying color across the strip.
-6. Even Rainbow Cycle: Cycles through all colors like rainbow, but the colors are evenly distributed.
+6. **TBD**
 7. Simple Chase Rainbow: A simple chase that goes through all the colors available to it.
 8. Theatre Chase Rainbow: Lights every third pixel in a rainbow fashion.
 9. Rainbow Pong: One pixel bounces back and forth across the strip, changing color when it touches a wall.
@@ -59,6 +59,6 @@ All Patterns repeat indefinitely, until a new pattern is provided.
 11. Christmas Lights: Lights flash and light up in Christmas colors.
 12. Fiesta: Lights pseudo-randomly flash in warm colors.
 13. Pac-Man: A simple one-dimensional demonstration of pac-man is shown.
-14. **TBD**
-15. **TBD**
+14. Custom Pattern #1.
+15. Custom Pattern #2.
 16. No lights.
