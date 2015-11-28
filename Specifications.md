@@ -24,6 +24,8 @@ Version 1.0.3
 (Req I.1, I.2, Spec I.A.1)
 3. The 5V power supply shall connect to the +5V pin on the LED strip.
 (Req II.2, Spec I.A.1, I.A.2)
+**4. A GPIO pin on the TIVA board will connect to the piezo speaker.
+(Req II.3, Spec I.A.5)**
 
 ### II. Software
 #### A. General
@@ -41,6 +43,8 @@ Version 1.0.3
 (Spec II.A.5)
 7. Commands will be passed to the LED strip via an SPI protocol, specific to the LED strip.
 (Req I.1, I.2, II.1, Spec I.A.1, I.B.2, II.A.6)
+**8. The speaker will be sent frequencies for notes using system delays of various lengths.
+(Req III.4, Spec I.B.4)**
 
 #### B. Patterns
 All Patterns repeat indefinitely, until a new pattern is provided.
