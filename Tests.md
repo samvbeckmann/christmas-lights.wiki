@@ -1,4 +1,4 @@
-Version 1.0.2
+Version 1.0.3
 
 # Test Protocol
 A test file, named `test.c` will be provided that performs all of the following
@@ -37,6 +37,7 @@ with wrap-around, such that the rainbow appears to be moving down the strip.
 #### A. Functions to Test
 1. Pressing a button on the keypad turns the LED strip on, starting a pattern on the strip.
 2. Pressing a new button stops the current pattern, and starts to display a new pattern on the strip.
+
 #### B. Test Protocol
 **TBD**
 ## IV. Pattern Tests
