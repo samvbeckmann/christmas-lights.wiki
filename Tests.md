@@ -1,8 +1,15 @@
-#Testing
-
 Version 1.0.0
 
-### I. Piezo Speaker
+# Test Protocol
+A test file, named `test.c` will be provided that performs all of the following
+tests. Verification that the tests have passed will be performed by a tester (human).  
+
+The project will be considered functional when two separate testers verify the program
+has passed all tests.
+
+# Tests
+
+## I. Piezo Speaker
 #### A. Functions to Test
 1. The speaker can play all the notes required for the tune "Jingle Bells".
 2. The notes play the correct length of a beat.
@@ -10,5 +17,18 @@ Version 1.0.0
 
 #### B. Test Protocol
 1. Play a scale made up of the notes of "Jingle Bells".
-* Send the frequency of each consecutive note to the speaker.
-* Make each note play the same length. 
+    * Send the frequency of each consecutive note to the speaker.
+    * Make each note play the same length. 
+
+## II. LED Library
+#### A. Functions to Test
+1. The LED Library should be able to set the color of any pixel on the LED strip,
+without changing any other pictures.
+2. The LED Library should be able to update the display on the LED strip.
+
+#### B. Test Protocol
+1. Cycle through a "Rainbow" pattern on the strip.
+    * Each pixel should be a slightly different color than the pixel previous to it,
+such that all the pixels on the strip demonstrate the full range of color available.
+    * At each timestep, every pixel should be updated to be the color of the previous pixel,
+with wrap-around, such that the rainbow appears to be moving down the strip.
