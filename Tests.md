@@ -1,4 +1,4 @@
-Version 1.0.0
+Version 1.0.1
 
 # Test Protocol
 A test file, named `test.c` will be provided that performs all of the following
