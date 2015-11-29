@@ -35,7 +35,8 @@ with wrap-around, such that the rainbow appears to be moving down the strip.
 
 ## III. Keypad Tests
 #### A. Functions to Test
-**TBD**
+1. Pressing a button on the keypad turns the LED strip on, starting a pattern on the strip.
+2. Pressing a new button stops the current pattern, and starts to display a new pattern on the strip.
 #### B. Test Protocol
 **TBD**
 ## IV. Pattern Tests
