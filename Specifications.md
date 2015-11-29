@@ -1,6 +1,8 @@
 #Specifications
 
-Version 1.0.4
+Version 1.0.5
+
+*Note: Recent updates in __Bold__.*
 
 ### I. Hardware
 #### A. Components
@@ -22,8 +24,8 @@ Version 1.0.4
 (Req III.1, Spec I.A.4)
 2. Two GPIO pins on the TIVA board will connect to the data / clock pins on the LED strip.
 (Req I.1, I.2, Spec I.A.1)
-3. The 5V power supply shall connect to the +5V pin on the LED strip.
-(Req II.2, Spec I.A.1, I.A.2)
+3. ~~The 5V power supply shall connect to the +5V pin on the LED strip.
+(Req II.2, Spec I.A.1, I.A.2)~~
 4. **A GPIO pin on the TIVA board will connect to the piezo speaker.
 (Req II.3, Spec I.A.5)**
 
@@ -55,7 +57,7 @@ All Patterns repeat indefinitely, until a new pattern is provided.
 3. Ping-Pong: One pixel bounces back and forth across the strip.
 4. Rainbow: The whole strip cycles through all the colors available. 
 5. Rainbow Cycle: Cycles through all the colors available, varying color across the strip.
-6. **TBD**
+6. ~~TBD~~ **Static Rainbow: Displays the array of colors spread throughout the strip, similar to Rainbow Cycle, but with no movement.
 7. Simple Chase Rainbow: A simple chase that goes through all the colors available to it.
 8. Theatre Chase Rainbow: Lights every third pixel in a rainbow fashion.
 9. Rainbow Pong: One pixel bounces back and forth across the strip, changing color when it touches a wall.
