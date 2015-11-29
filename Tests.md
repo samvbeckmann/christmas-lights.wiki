@@ -32,3 +32,22 @@ without changing any other pictures.
 such that all the pixels on the strip demonstrate the full range of color available.
     * At each timestep, every pixel should be updated to be the color of the previous pixel,
 with wrap-around, such that the rainbow appears to be moving down the strip.
+
+## III. Keypad Tests
+#### A. Functions to Test
+**TBD**
+#### B. Test Protocol
+**TBD**
+## IV. Pattern Tests
+#### A. Functions to Test
+1. The LED strip lights and speaker should be in sync when the "Jingle Bells" pattern is selected.
+2. The "Christmas Lights" pattern should be made up of red, white, and green colored pixels, and contain motion.
+
+#### B. Test Protocol
+1. Run the "Jingle Bells" pattern.
+    * Each time the LED strip changes, the speaker should play the next note in Jingle Bells.
+    * The LED strip should be entirely colored in red, white, and green.
+    * The notes produced by the speaker should match the tune of Jingle Bells.
+2. Run the Christmas Lights pattern.
+    * The LED strip should be entirely colored in red, white, and green.
+    * The LED strip should change its pattern continually, creating a loop.
