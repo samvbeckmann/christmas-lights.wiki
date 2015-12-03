@@ -1,4 +1,4 @@
-Version 1.0.3
+Version 1.0.4
 
 # Test Protocol
 A test file, named `test.c` will be provided that performs all of the following
@@ -27,7 +27,7 @@ without changing any other pictures.
 2. The LED Library should be able to update the display on the LED strip.
 
 #### B. Test Protocol
-1. Cycle through a "Rainbow" pattern on the strip.
+1. Enable the "Rainbow Cycle" pattern on the strip.
     * Each pixel should be a slightly different color than the pixel previous to it,
 such that all the pixels on the strip demonstrate the full range of color available.
     * At each timestep, every pixel should be updated to be the color of the previous pixel,
