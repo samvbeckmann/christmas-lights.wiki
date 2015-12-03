@@ -1,23 +1,21 @@
 #Specifications
 
-Version 1.0.5
-
-*Note: Recent updates in __Bold__.*
+Version 1.1.0
 
 ### I. Hardware
 #### A. Components
 1. The LED strip used will be a `LPD8806` 1m strip,
 [bought from Adafruit](https://www.adafruit.com/products/306).
 (Req I.4, II.1)
-2. The power supply for the LED strip will be a 5V 2A switching power supply,
-[bought from Adafruit](http://www.adafruit.com/products/276).
-(Req II.2, Spec I.A.1)
+2. The TIVA board, speaker, and LED strip will be powered through a USB connection.
+(Req II.2, Spec I.A.1, Spec I.A.5)
 3. To connect the LED strip to the TIVA board, a 4-pin JST SM plug and receptical will be used,
 [bought from Adafruit](http://www.adafruit.com/products/578).
 (Spec I.A.1)
 4. The 4x4 matrix keypad and cables provided with the class will be used for input.
 (Req III.1)
-5. **TBD: The speaker used to broadcast the tune of "Jingle Bells"**
+5. A Piezo speaker will be used to broadcast the tune of Jingle Bells
+(Req II.3)
 
 ##### B. Usage
 1. I/O for the matrix keypad will be connected to GPIO ports on the TIVA board.
@@ -26,8 +24,8 @@ Version 1.0.5
 (Req I.1, I.2, Spec I.A.1)
 3. ~~The 5V power supply shall connect to the +5V pin on the LED strip.
 (Req II.2, Spec I.A.1, I.A.2)~~
-4. **A GPIO pin on the TIVA board will connect to the piezo speaker.
-(Req II.3, Spec I.A.5)**
+4. A GPIO pin on the TIVA board will connect to the piezo speaker.
+(Req II.3, Spec I.A.5)
 
 ### II. Software
 #### A. General
@@ -45,8 +43,8 @@ Version 1.0.5
 (Spec II.A.5)
 7. Commands will be passed to the LED strip via an SPI protocol, specific to the LED strip.
 (Req I.1, I.2, II.1, Spec I.A.1, I.B.2, II.A.6)
-8. **The speaker will be sent frequencies for notes using system delays of various lengths.
-(Req III.4, Spec I.B.4)**
+8. The speaker will be sent frequencies for notes using system delays of various lengths.
+(Req III.4, Spec I.B.4)
 
 #### B. Patterns
 All Patterns repeat indefinitely, until a new pattern is provided.
@@ -57,7 +55,7 @@ All Patterns repeat indefinitely, until a new pattern is provided.
 3. Ping-Pong: One pixel bounces back and forth across the strip.
 4. Rainbow: The whole strip cycles through all the colors available. 
 5. Rainbow Cycle: Cycles through all the colors available, varying color across the strip.
-6. ~~TBD~~ **Static Rainbow: Displays the array of colors spread throughout the strip, similar to Rainbow Cycle, but with no movement.
+6. Static Rainbow: Displays the array of colors spread throughout the strip, similar to Rainbow Cycle, but with no movement.
 7. Simple Chase Rainbow: A simple chase that goes through all the colors available to it.
 8. Theatre Chase Rainbow: Lights every third pixel in a rainbow fashion.
 9. Rainbow Pong: One pixel bounces back and forth across the strip, changing color when it touches a wall.
@@ -65,6 +63,6 @@ All Patterns repeat indefinitely, until a new pattern is provided.
 11. Christmas Lights: Lights flash and light up in Christmas colors.
 12. Fiesta: Lights pseudo-randomly flash in warm colors.
 13. Pac-Man: A simple one-dimensional demonstration of pac-man is shown.
-14. Custom Pattern #1.
-15. Custom Pattern #2.
+14. **TBD**
+15. **TBD**
 16. No lights.
