@@ -1,4 +1,4 @@
-Version 1.0.5
+Version 1.1.0
 
 # Test Protocol
 A test file, named `test.c` will be provided that performs all of the following
@@ -16,9 +16,9 @@ has passed all tests.
 3. The speaker is able to change from one beat to the next. 
 
 #### B. Test Protocol
-1. Play a scale made up of the notes of "Jingle Bells".
-    * Send the frequency of each consecutive note to the speaker.
-    * Make each note play the same length. 
+1. Play the 4 bars of "Jingle Bells".
+    * Send the frequency and length of each consecutive note to the speaker.
+    * Tester should confirm that the beginning of "Jingle Bells" is playing.
 
 ## II. LED Library
 #### A. Functions to Test
@@ -48,7 +48,7 @@ with wrap-around, such that the rainbow appears to be moving down the strip.
 ## IV. Pattern Tests
 #### A. Functions to Test
 1. The LED strip lights and speaker should be in sync when the "Jingle Bells" pattern is selected.
-2. The "Christmas Lights" pattern should be made up of red, white, and green colored pixels, and contain motion.
+2. The "Christmas Lights" pattern should show slowly pulsing white pixels randomly to represent snowflakes.
 
 #### B. Test Protocol
 1. Run the "Jingle Bells" pattern.
@@ -56,8 +56,8 @@ with wrap-around, such that the rainbow appears to be moving down the strip.
     * The LED strip should be entirely colored in red, white, and green.
     * The notes produced by the speaker should match the tune of Jingle Bells.
 2. Run the Christmas Lights pattern.
-    * The LED strip should be entirely colored in red, white, and green.
-    * The LED strip should change its pattern continually, creating a loop.
+    * The LED strip should randomly light up pixels in white.
+    * Pixels should change intensity smoothly, pulsing on and off.
 
 ## Signatures:
 Tester 1: _________________________________
