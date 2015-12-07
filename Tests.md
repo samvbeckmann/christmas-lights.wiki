@@ -1,8 +1,8 @@
 Version 1.1.0
 
 # Test Protocol
-A test file, named `test.c` will be provided that performs all of the following
-tests. Verification that the tests have passed will be performed by a tester (human).  
+The following tests should be possible with the completed program.
+Verification that the tests have passed will be performed by a tester (human).  
 
 The project will be considered functional when two separate testers verify the program
 has passed all tests.
