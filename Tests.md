@@ -1,4 +1,4 @@
-Version 1.0.4
+Version 1.0.5
 
 # Test Protocol
 A test file, named `test.c` will be provided that performs all of the following
@@ -39,7 +39,12 @@ with wrap-around, such that the rainbow appears to be moving down the strip.
 2. Pressing a new button stops the current pattern, and starts to display a new pattern on the strip.
 
 #### B. Test Protocol
-**TBD**
+1. Push button `4` on the matrix keypad.
+    * Ensure the "rainbow cycle" pattern is playing.
+2. Push button `D` on the matrix keypad.
+    * Ensure the current rainbow cycle pattern stops.
+    * The LED strip should be off after pushing the button.
+
 ## IV. Pattern Tests
 #### A. Functions to Test
 1. The LED strip lights and speaker should be in sync when the "Jingle Bells" pattern is selected.
@@ -53,3 +58,8 @@ with wrap-around, such that the rainbow appears to be moving down the strip.
 2. Run the Christmas Lights pattern.
     * The LED strip should be entirely colored in red, white, and green.
     * The LED strip should change its pattern continually, creating a loop.
+
+## Signatures:
+Tester 1: _________________________________
+
+Tester 2: _________________________________
